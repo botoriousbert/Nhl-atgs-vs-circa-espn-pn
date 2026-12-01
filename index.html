@@ -1,3 +1,4 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -361,12 +362,22 @@ table.t td.meta{font-family:var(--txt);font-size:.85rem;color:var(--mute);font-w
 const SEASON = { label:'2026–27', start:'2026-09-29' };
 
 // Today's slate. Optional: game:'EDM @ VGK', time:'7:00 PM', u:1 (units, default 1).
-// boost:true tags a boosted price. status:'pending' marks a play not placed yet (shown, but left out of the counts). status:'untracked' marks a bet you're keeping that doesn't count in the tracker (e.g. no Circa line). status:'cashed' shows the play struck through and drops it from the count.
+// boost:true tags a boosted price. fb:true tags a free bet. status:'pending' marks a play not placed yet (shown, but left out of the counts). status:'untracked' marks a bet you're keeping that doesn't count in the tracker (e.g. no Circa line). status:'cashed' shows the play struck through and drops it from the count.
 const TODAY = {
-  date: '2026-11-16',
+  date: '2026-12-01',
   plays: [
     // { player:'Player Name', book:'Bet365', odds:310, fv:281, ev:7.7, game:'MIN @ DAL', time:'8:00 PM' },
-    { player:'Cole Caufield', book:'MGM', odds:155, fv:137, ev:7.5 },
+    { player:'Nazem Kadri',     book:'MGM',   odds:290, fv:271, ev:5.0 },
+    { player:'Lucas Raymond',   book:'MGM',   odds:200, fv:186, ev:4.7 },
+    { player:'Cutter Gauthier', book:'Novig', odds:135, fv:127, ev:3.5 },
+    { player:'Ilya Protas',     book:'MGM',   odds:325, fv:311, ev:3.4 },
+    { player:'Kirill Kaprizov', book:'Novig', odds:117, fv:110, ev:3.4 },
+    { player:'Jack Eichel',     book:'MGM',   odds:210, fv:200, ev:3.2 },
+    { player:'Connor McDavid',  book:'MGM',   odds:140, fv:134, ev:2.7 },
+    { player:'Alex Tuch',       book:'MGM',   odds:165, fv:158, ev:2.6 },
+    { player:'Nico Hischier',   book:'MGM',   odds:185, fv:179, ev:2.0 },
+    { player:'Mats Zuccarello',    book:'Bet365', odds:637, fv:343, ev:7.3, boost:true },
+    { player:'Gabriel Landeskog',  book:'Bet365', odds:300, fv:294, ev:1.6 },
   ],
 };
 
@@ -712,6 +723,77 @@ const LOG = [
   { d:'2026-11-15', p:'Ivar Stenberg',     b:'MGM',        o:340, fv:332, ev:2.0, r:'W' },
   { d:'2026-11-15', p:'Beckett Sennecke',  b:'Novig',      o:182, r:'W' },
   { d:'2026-11-15', p:'Jason Robertson',   b:'DraftKings', o:165, r:'W' },
+
+  // Nov 16
+  { d:'2026-11-16', p:'Cole Caufield',     b:'MGM',   o:155, fv:146, ev:3.5, r:'L' },
+  { d:'2026-11-16', p:'Vincent Trocheck',  b:'MGM',   o:200, fv:199, ev:0.2, r:'W' },
+  { d:'2026-11-16', p:'Juraj Slafkovsky',  b:'Novig', o:300, fv:287, ev:3.5, r:'L' },
+
+  // Nov 17
+  { d:'2026-11-17', p:'Mason Marchment',   b:'Bet365', o:325, fv:307, ev:4.5, r:'W' },
+  { d:'2026-11-17', p:'Macklin Celebrini', b:'Bet365', o:130, fv:126, ev:1.6, r:'L' },
+  { d:'2026-11-17', p:'Tage Thompson',     b:'MGM',    o:155, fv:154, ev:0.4, r:'W' },
+  { d:'2026-11-17', p:'Joel Eriksson Ek',  b:'Novig',  o:233, fv:231, ev:0.6, r:'W' },
+  { d:'2026-11-17', p:'Gabriel Vilardi',   b:'Bet365', o:275, fv:265, ev:2.8, r:'L' },
+  { d:'2026-11-17', p:'William Nylander',  b:'Novig',  o:160, fv:154, ev:2.3, r:'L' },
+  { d:'2026-11-17', p:'Mikko Rantanen',    b:'MGM',    o:230, fv:227, ev:0.8, r:'W' },
+
+  // Nov 19
+  { d:'2026-11-19', p:'Valeri Nichushkin', b:'Novig',      o:400, fv:395, ev:1.0, r:'L' },
+  { d:'2026-11-19', p:'Cutter Gauthier',   b:'Novig',      o:122, fv:119, ev:1.5, r:'L' },
+
+  // Nov 22
+  { d:'2026-11-22', p:'Jason Robertson',   b:'MGM',    o:145, fv:142, ev:1.2, r:'L' },
+
+  // Nov 23
+  { d:'2026-11-23', p:'Juraj Slafkovsky',  b:'DraftKings', o:255, fv:240, ev:4.4, r:'L' },
+  { d:'2026-11-23', p:'Clayton Keller',    b:'MGM',        o:230, fv:220, ev:3.0, r:'L' },
+  { d:'2026-11-23', p:'Matty Beniers',     b:'MGM',        o:275, fv:267, ev:2.1, r:'L' },
+  { d:'2026-11-23', p:'Gabriel Vilardi',   b:'FanDuel',    o:300, fv:234, ev:1.6, r:'W', note:'boosted' },
+  { d:'2026-11-23', p:'Will Smith',        b:'MGM',        o:275, fv:269, ev:1.6, r:'L' },
+  { d:'2026-11-23', p:'Dylan Cozens',      b:'MGM',        o:250, fv:249, ev:0.2, r:'L' },
+  { d:'2026-11-23', p:'Kirill Kaprizov',   b:'MGM',        o:110, fv:110, ev:0.1, r:'W' },
+  { d:'2026-11-23', p:'Vincent Trocheck',  b:'FanDuel',    o:250, fv:237, ev:3.7, r:'L' },
+  { d:'2026-11-23', p:'Timo Meier',        b:'DraftKings', o:255, fv:249, ev:1.8, r:'W' },
+  { d:'2026-11-23', p:'Kyle Connor',       b:'MGM',        o:130, fv:128, ev:0.8, r:'L' },
+
+  // Nov 24
+  { d:'2026-11-24', p:'Vasily Podkolzin',  b:'MGM',        o:310, fv:287, ev:6.0, r:'W' },
+  { d:'2026-11-24', p:'Leon Draisaitl',    b:'ProphetX',   o:125, fv:123, ev:1.0, r:'L' },
+
+  // Nov 25
+  { d:'2026-11-25', p:'Zach Benson',       b:'Bet365',     o:350, fv:329, ev:4.8, r:'W', fb:true, note:'free bet' },
+  { d:'2026-11-25', p:'Ryan Leonard',      b:'MGM',        o:300, fv:290, ev:2.5, r:'W' },
+  { d:'2026-11-25', p:'Jack Hughes',       b:'MGM',        o:180, fv:174, ev:2.2, r:'L' },
+  { d:'2026-11-25', p:'Alex Tuch',         b:'MGM',        o:200, fv:196, ev:1.4, r:'W' },
+  { d:'2026-11-25', p:'Mavrik Bourque',    b:'Novig',      o:590, fv:554, ev:5.5, r:'W' },
+  { d:'2026-11-25', p:'Brady Tkachuk',     b:'MGM',        o:220, fv:218, ev:0.6, r:'L' },
+  { d:'2026-11-25', p:'Clayton Keller',    b:'MGM',        o:275, fv:267, ev:2.1, r:'L' },
+  { d:'2026-11-25', p:'Ivar Stenberg',     b:'MGM',        o:300, fv:292, ev:2.1, r:'L' },
+  { d:'2026-11-25', p:'Roope Hintz',       b:'Novig',      o:257, fv:257, ev:0.1, r:'L' },
+
+  // Nov 28
+  { d:'2026-11-28', p:'Ryan Leonard',      b:'MGM',        o:250, fv:240, ev:2.9, r:'L' },
+  { d:'2026-11-28', p:'Brock Nelson',      b:'Bet365',     o:390, fv:197, ev:2.7, r:'W', note:'boosted' },
+  { d:'2026-11-28', p:'Taylor Raddysh',    b:'MGM',        o:500, fv:487, ev:2.2, r:'L' },
+  { d:'2026-11-28', p:'Clayton Keller',    b:'MGM',        o:300, fv:291, ev:2.2, r:'L' },
+  { d:'2026-11-28', p:'Jake Guentzel',     b:'MGM',        o:195, fv:192, ev:1.1, r:'L' },
+  { d:'2026-11-28', p:'Nick Suzuki',       b:'MGM',        o:250, fv:246, ev:1.0, r:'W' },
+  { d:'2026-11-28', p:'Cole Caufield',     b:'MGM',        o:180, fv:179, ev:0.5, r:'L' },
+
+  // Nov 29
+  { d:'2026-11-29', p:'Roman Kantserov',   b:'MGM',        o:275, fv:258, ev:4.6, r:'L' },
+  { d:'2026-11-29', p:'Anton Frondell',    b:'MGM',        o:340, fv:335, ev:1.2, r:'L' },
+  { d:'2026-11-29', p:'Joel Eriksson Ek',  b:'MGM',        o:200, fv:198, ev:0.5, r:'L' },
+
+  // Nov 30
+  { d:'2026-11-30', p:'Kent Johnson',      b:'MGM',        o:240, fv:233, ev:2.2, r:'L' },
+  { d:'2026-11-30', p:'Cole Caufield',     b:'MGM',        o:175, fv:171, ev:1.4, r:'L' },
+  { d:'2026-11-30', p:'Shane Pinto',       b:'MGM',        o:250, fv:245, ev:1.3, r:'L' },
+  { d:'2026-11-30', p:'Porter Martone',    b:'DraftKings', o:500, fv:385, ev:3.0, r:'L' },
+  { d:'2026-11-30', p:'Tyson Foerster',    b:'FanDuel',    o:275, fv:265, ev:2.7, r:'L' },
+  { d:'2026-11-30', p:'Kyle Connor',       b:'MGM',        o:105, fv:102, ev:1.6, r:'L' },
+  { d:'2026-11-30', p:'William Nylander',  b:'FanDuel',    o:300, fv:239, ev:0.4, r:'L' },
 ];
 
 // Free bet adjustments (negative numbers), dated to the month they belong in.
@@ -911,7 +993,7 @@ function renderToday() {
   }
   const maxEV = Math.max(5, ...live.filter(p => p.ev != null && !p.boost).map(p => p.ev));  // boosts don't stretch the bar scale
   $('todayBody').innerHTML = plays.map((p, i) => {
-    const meta = [p.boost ? 'Boosted' : '', p.ev < 0 ? 'Now −EV, can\'t cash out' : '', p.game, p.time].filter(Boolean).join(', ');
+    const meta = [p.fb ? 'Free bet' : '', p.boost ? 'Boosted' : '', p.ev < 0 ? 'Now −EV, can\'t cash out' : '', p.game, p.time].filter(Boolean).join(', ');
     return `<div class="prow${p.status === 'cashed' ? ' cashed' : (p.status === 'pending' || p.status === 'untracked') ? ' pending' : ''}${i === 0 && !p.status ? ' top' : ''}">
       <div><span class="player">${p.player}</span>
         <span class="pmeta">${p.status === 'pending' ? '<span class="ptag">Pending</span>' : p.status === 'untracked' ? '<span class="ptag">Not tracked</span>' : ''}${p.status === 'cashed' ? 'Cashed out, ' : ''}<span class="mbook">${dot(p.book)}${p.book}${meta ? ', ' : ''}</span>${meta}${(p.u ?? 1) !== 1 ? ' (' + p.u + 'u)' : ''}</span></div>
@@ -1136,3 +1218,5 @@ renderSeason($('view-archive'), ARCHIVE, { title: '2025–26 regular season', sp
 </script>
 </body>
 </html>
+
+</body></html>
