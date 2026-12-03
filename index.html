@@ -364,20 +364,27 @@ const SEASON = { label:'2026–27', start:'2026-09-29' };
 // Today's slate. Optional: game:'EDM @ VGK', time:'7:00 PM', u:1 (units, default 1).
 // boost:true tags a boosted price. fb:true tags a free bet. status:'pending' marks a play not placed yet (shown, but left out of the counts). status:'untracked' marks a bet you're keeping that doesn't count in the tracker (e.g. no Circa line). status:'cashed' shows the play struck through and drops it from the count.
 const TODAY = {
-  date: '2026-12-01',
+  date: '2026-12-03',
   plays: [
     // { player:'Player Name', book:'Bet365', odds:310, fv:281, ev:7.7, game:'MIN @ DAL', time:'8:00 PM' },
-    { player:'Nazem Kadri',     book:'MGM',   odds:290, fv:271, ev:5.0 },
-    { player:'Lucas Raymond',   book:'MGM',   odds:200, fv:186, ev:4.7 },
-    { player:'Cutter Gauthier', book:'Novig', odds:135, fv:127, ev:3.5 },
-    { player:'Ilya Protas',     book:'MGM',   odds:325, fv:311, ev:3.4 },
-    { player:'Kirill Kaprizov', book:'Novig', odds:117, fv:110, ev:3.4 },
-    { player:'Jack Eichel',     book:'MGM',   odds:210, fv:200, ev:3.2 },
-    { player:'Connor McDavid',  book:'MGM',   odds:140, fv:134, ev:2.7 },
-    { player:'Alex Tuch',       book:'MGM',   odds:165, fv:158, ev:2.6 },
-    { player:'Nico Hischier',   book:'MGM',   odds:185, fv:179, ev:2.0 },
-    { player:'Mats Zuccarello',    book:'Bet365', odds:637, fv:343, ev:7.3, boost:true },
-    { player:'Gabriel Landeskog',  book:'Bet365', odds:300, fv:294, ev:1.6 },
+    { player:'Dylan Cozens',       book:'MGM',        odds:300, fv:263, ev:10.1 },
+    { player:'Sam Bennett',        book:'MGM',        odds:300, fv:270, ev:8.2 },
+    { player:'Andrei Svechnikov',  book:'MGM',        odds:195, fv:176, ev:6.9 },
+    { player:'Dylan Guenther',     book:'MGM',        odds:230, fv:210, ev:6.5 },
+    { player:'Carter Verhaeghe',   book:'MGM',        odds:300, fv:277, ev:6.0 },
+    { player:'Joel Farabee',       book:'MGM',        odds:260, fv:240, ev:6.0 },
+    { player:'Matt Coronato',      book:'MGM',        odds:260, fv:240, ev:6.0 },
+    { player:'Brady Tkachuk',      book:'MGM',        odds:175, fv:164, ev:4.0 },
+    { player:'Kent Johnson',       book:'MGM',        odds:360, fv:344, ev:3.6 },
+    { player:'Jack Eichel',        book:'MGM',        odds:155, fv:146, ev:3.6 },
+    { player:'Alex DeBrincat',     book:'MGM',        odds:200, fv:190, ev:3.3 },
+    { player:'Matthew Tkachuk',    book:'DraftKings', odds:250, fv:240, ev:3.0 },
+    { player:'William Karlsson',   book:'MGM',        odds:275, fv:264, ev:3.0 },
+    { player:'Jack Hughes',        book:'MGM',        odds:195, fv:187, ev:2.8 },
+    { player:'Trevor Zegras',      book:'MGM',        odds:340, fv:329, ev:2.6 },
+    { player:'Wyatt Johnston',     book:'MGM',        odds:165, fv:158, ev:2.6 },
+    { player:'Kirill Kaprizov',    book:'Novig',      odds:130, fv:124, ev:2.6 },
+    { player:'Mika Zibanejad',     book:'MGM',        odds:210, fv:203, ev:2.4 },
   ],
 };
 
@@ -794,6 +801,28 @@ const LOG = [
   { d:'2026-11-30', p:'Tyson Foerster',    b:'FanDuel',    o:275, fv:265, ev:2.7, r:'L' },
   { d:'2026-11-30', p:'Kyle Connor',       b:'MGM',        o:105, fv:102, ev:1.6, r:'L' },
   { d:'2026-11-30', p:'William Nylander',  b:'FanDuel',    o:300, fv:239, ev:0.4, r:'L' },
+
+  // Dec 1
+  { d:'2026-12-01', p:'Nazem Kadri',       b:'MGM',        o:290, fv:271, ev:5.0, r:'W' },
+  { d:'2026-12-01', p:'Lucas Raymond',     b:'MGM',        o:200, fv:186, ev:4.7, r:'L' },
+  { d:'2026-12-01', p:'Cutter Gauthier',   b:'MGM',        o:135, fv:127, ev:3.5, r:'L' },
+  { d:'2026-12-01', p:'Ilya Protas',       b:'MGM',        o:325, fv:311, ev:3.4, r:'L' },
+  { d:'2026-12-01', p:'Kirill Kaprizov',   b:'Novig',      o:117, fv:110, ev:3.4, r:'W' },
+  { d:'2026-12-01', p:'Jack Eichel',       b:'MGM',        o:210, fv:200, ev:3.2, r:'L' },
+  { d:'2026-12-01', p:'Connor McDavid',    b:'MGM',        o:140, fv:134, ev:2.7, r:'W' },
+  { d:'2026-12-01', p:'Alex Tuch',         b:'MGM',        o:165, fv:158, ev:2.6, r:'L' },
+  { d:'2026-12-01', p:'Nico Hischier',     b:'MGM',        o:185, fv:179, ev:2.0, r:'W' },
+  { d:'2026-12-01', p:'Mats Zuccarello',   b:'Bet365',     o:637, fv:343, ev:7.3, r:'L', note:'boosted' },
+  { d:'2026-12-01', p:'Gabriel Landeskog', b:'Bet365',     o:300, fv:294, ev:1.6, r:'W' },
+
+  // Dec 2
+  { d:'2026-12-02', p:'Bryan Rust',        b:'Novig',      o:257, fv:238, ev:5.6, r:'L' },
+  { d:'2026-12-02', p:'Cole Caufield',     b:'Novig',      o:163, fv:150, ev:5.4, r:'L' },
+  { d:'2026-12-02', p:'Clayton Keller',    b:'MGM',        o:200, fv:190, ev:3.4, r:'W' },
+  { d:'2026-12-02', p:'Kyle Connor',       b:'MGM',        o:130, fv:124, ev:2.6, r:'L' },
+  { d:'2026-12-02', p:'Dylan Guenther',    b:'Novig',      o:160, fv:154, ev:2.4, r:'L' },
+  { d:'2026-12-02', p:'Mason McTavish',    b:'Novig',      o:270, fv:253, ev:4.8, r:'L' },
+  { d:'2026-12-02', p:'Jake Neighbours',   b:'Novig',      o:300, fv:285, ev:3.9, r:'W' },
 ];
 
 // Free bet adjustments (negative numbers), dated to the month they belong in.
